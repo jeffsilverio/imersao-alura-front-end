@@ -1,4 +1,4 @@
-# Imersão Fron-End com IA ALura
+# Imersão Front-End com IA ALura
 
 Este projeto é uma aplicação web front-end inspirada na interface da Netflix, desenvolvida durante a Imersão Alura. A ideia é demonstrar como criar uma experiência visual semelhante a uma plataforma de streaming, com foco em layout, navegação e estilos.
 
