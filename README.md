@@ -1,9 +1,5 @@
 # Imersão Front-End com IA Alura
 
-> Este projeto foi desenvolvido com o auxílio de IA generativa para acelerar a prototipagem e suporte conceitual.
->
-> Nota: o código e as edições foram realizados principalmente no editor Visual Studio Code.
-
 Este projeto é uma aplicação web front-end inspirada na interface da Netflix, desenvolvida durante a Imersão Alura. A ideia é demonstrar como criar uma experiência visual semelhante a uma plataforma de streaming, com foco em layout, navegação e estilos visuais.
 
 ## 🎯 Objetivo
