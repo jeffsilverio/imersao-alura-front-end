@@ -1,6 +1,6 @@
 # Site Imersão Alura
 
-Este projeto é uma aplicação web front-end inspirada na interface da Netflix, desenvolvida durante a Imersão Alura. A ideia é demonstrar como criar uma experiência visual semelhante a uma plataforma de streaming com HTML, CSS e JavaScript puro.
+Este projeto é uma aplicação web front-end inspirada na interface da Netflix, desenvolvida durante a Imersão Alura. A ideia é demonstrar como criar uma experiência visual semelhante a uma plataforma de streaming, com foco em layout, navegação e estilos.
 
 ## 🎯 Objetivo
 
@@ -68,7 +68,8 @@ Este projeto foi desenvolvido como estudo de front-end e pode ser expandido com:
 - integração com APIs de filmes e séries;
 - animações mais avançadas;
 - responsividade melhorada para dispositivos móveis;
-- implementação de busca e filtros.
+- implementação de busca e filtros;
+- integração com Inteligência Artificial (IA) na construção do projeto.
 
 ## 👨‍💻 Autor
 
