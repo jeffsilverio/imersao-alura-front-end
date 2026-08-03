@@ -71,8 +71,6 @@ Este projeto foi desenvolvido como estudo de front-end e pode ser expandido com:
 - implementação de busca e filtros;
 - integração com IA generativa como ferramenta de auxílio na construção do projeto, utilizada como suporte conceitual e para aumentar a produtividade.
 
-Nota adicional: o desenvolvimento e as edições do código foram feitos principalmente usando o Visual Studio Code, e parte do trabalho contou com sugestões geradas por ferramentas de IA para acelerar prototipagem e revisar trechos de código.
-
 ## 👨‍💻 Autor
 
 Projeto desenvolvido durante a Imersão Alura.
