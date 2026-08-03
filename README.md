@@ -69,7 +69,7 @@ Este projeto foi desenvolvido como estudo de front-end e pode ser expandido com:
 - animações mais avançadas;
 - responsividade melhorada para dispositivos móveis;
 - implementação de busca e filtros;
-- integração com IA generativa como ferramenta de auxílio na construção do projeto.
+- integração com IA generativa como ferramenta de auxílio na construção do projeto, utilizada como suporte conceitual e para aumentar a produtividade.
 
 ## 👨‍💻 Autor
 
